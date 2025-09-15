@@ -1,0 +1,66 @@
+.gpt_feature {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem; /* spacing around section */
+}
+
+.gpt_feature-content {
+  width: 100%;
+  max-width: 1200px; /* keeps everything centered */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.gpt_feature-heading {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.gpt_feature-heading h1 {
+  font-size: 34px;
+  line-height: 45px;
+  font-weight: 800;
+  font-family: var(--font-family);
+}
+
+.gpt_feature-heading p {
+  color: var(--color-subtext);
+  font-size: 16px;
+  line-height: 30px;
+  margin-top: 1.5rem;
+}
+
+.gpt_feature-container {
+  flex: 1.5;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2-column layout */
+  gap: 2rem;
+  color: white;
+}
+
+@media screen and (max-width: 990px) {
+  .gpt_feature-content {
+    flex-direction: column;
+  }
+
+  .gpt_feature-container {
+    grid-template-columns: 1fr; /* single column on small screens */
+  }
+
+  .gpt_feature-heading {
+    margin-bottom: 2rem;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .gpt_feature-heading h1 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+}
